@@ -8,7 +8,7 @@ lanzan enemigos, poderes y obstáculos con sus regalos.
 ## 1. Descarga y abre
 
 1. En [Releases](https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.0.0) baja
-   **`Mario Roguelike R64 1.0.0.zip`**.
+   **`Mario-Roguelike-R64-1.0.0.zip`**.
 2. Descomprímelo donde quieras. **No se instala.**
 3. Abre **`Mario Roguelike R64.exe`** y pulsa **COMENZAR**.
 

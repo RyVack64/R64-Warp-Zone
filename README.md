@@ -24,7 +24,7 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 
 ## Empieza en 5 minutos
 
-1. **Descarga los dos** desde Releases: `R64 Warp Zone Setup 0.1.0.exe` y `Mario Roguelike R64 1.0.0.zip`.
+1. **Descarga los dos** desde Releases: `R64-Warp-Zone-Setup-0.1.0.exe` y `Mario-Roguelike-R64-1.0.0.zip`.
 2. **Instala el launcher.** Windows avisará porque es un programa nuevo: *Más información* → *Ejecutar de todas formas*.
 3. **Abre el juego** (descomprime el zip y abre `Mario Roguelike R64.exe`).
 4. En el launcher: **Juegos → Probar conexión**. Si sale en verde, ya están conectados.

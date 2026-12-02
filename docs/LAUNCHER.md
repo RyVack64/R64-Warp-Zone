@@ -6,7 +6,7 @@ viene con sus acciones (con imagen) y unas reglas listas para usar.
 ## 1. Descarga e instala
 
 1. En [Releases](https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.1.0) baja
-   **`R64 Warp Zone Setup 0.1.0.exe`** (o el **Portable**, si no quieres instalar).
+   **`R64-Warp-Zone-Setup-0.1.0.exe`** (o el **Portable**, si no quieres instalar).
 2. Ábrelo. Windows mostrará *"Windows protegió su PC"* porque el programa es nuevo y no está firmado:
    pulsa **Más información** → **Ejecutar de todas formas**.
 
@@ -71,8 +71,8 @@ El **Simulador** de esa misma pantalla lanza eventos de prueba sin estar en dire
 
 | Archivo | Para qué |
 |---|---|
-| `R64 Warp Zone Setup 0.1.0.exe` | Instalador (recomendado). |
-| `R64 Warp Zone Portable 0.1.0.exe` | Sin instalar: un solo archivo. |
-| `R64 Warp Zone Portable DEBUG 0.1.0.exe` | Igual, pero con consola, para diagnosticar si algo falla. |
+| `R64-Warp-Zone-Setup-0.1.0.exe` | Instalador (recomendado). |
+| `R64-Warp-Zone-Portable-0.1.0.exe` | Sin instalar: un solo archivo. |
+| `R64-Warp-Zone-Portable-DEBUG-0.1.0.exe` | Igual, pero con consola, para diagnosticar si algo falla. |
 
 Los datos (reglas, historial) se guardan en `%APPDATA%\R64 Warp Zone`.
