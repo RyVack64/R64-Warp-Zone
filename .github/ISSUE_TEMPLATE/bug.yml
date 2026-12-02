@@ -1,0 +1,41 @@
+name: Reportar un bug
+description: Algo no funciona como debería.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: programa
+    attributes:
+      label: ¿En qué programa?
+      options:
+        - R64 Warp Zone (launcher)
+        - Mario Roguelike R64 (juego)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+      placeholder: "0.1.0 / 1.0.0"
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuéntalo en pocas palabras. Si puedes, pasos para que vuelva a pasar.
+      placeholder: "1. Abro el launcher\n2. Pulso Probar conexión\n3. Sale en rojo aunque el juego está abierto"
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas que pasara?
+  - type: textarea
+    id: adjuntos
+    attributes:
+      label: Capturas o paquete de diagnóstico
+      description: "Arrastra aquí capturas o el .zip de Diagnóstico del launcher (no incluye contraseñas)."
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      placeholder: "Windows 11"

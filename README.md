@@ -1,0 +1,63 @@
+<p align="center"><img src="docs/img/logo.png" alt="R64 Warp Zone" width="560"></p>
+
+<p align="center">
+  <b>Juegos interactivos para tus directos de TikTok LIVE</b><br>
+  Tus viewers mandan regalos, comentarios y likes… y cambian lo que pasa en el juego.
+</p>
+
+<p align="center">
+  <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.1.0"><b>Descargar el launcher</b></a> ·
+  <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.0.0"><b>Descargar el juego</b></a> ·
+  <a href="https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose">Reportar un bug</a>
+</p>
+
+---
+
+Aquí se publican las **descargas** de mis programas. Cada versión nueva sale en
+[Releases](https://github.com/RyVack64/R64-Warp-Zone/releases), y en
+[Issues](https://github.com/RyVack64/R64-Warp-Zone/issues) puedes reportar bugs y proponer ideas.
+
+| Programa | Qué es | Versión |
+|---|---|---|
+| **R64 Warp Zone** | El launcher: conecta tu directo de TikTok con el juego y pone un overlay en OBS. | 0.1.0 · Windows |
+| **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.0.0 · Windows |
+
+## Empieza en 5 minutos
+
+1. **Descarga los dos** desde Releases: `R64 Warp Zone Setup 0.1.0.exe` y `Mario Roguelike R64 1.0.0.zip`.
+2. **Instala el launcher.** Windows avisará porque es un programa nuevo: *Más información* → *Ejecutar de todas formas*.
+3. **Abre el juego** (descomprime el zip y abre `Mario Roguelike R64.exe`).
+4. En el launcher: **Juegos → Probar conexión**. Si sale en verde, ya están conectados.
+5. **Juegos → Overlay → Copiar** y pega la URL en OBS (Fuente → Navegador, 1920×1080).
+6. **En vivo**: escribe tu usuario de TikTok y pulsa **Conectar**. ¡Listo!
+
+Guías completas, paso a paso y con capturas:
+
+- [Guía del launcher R64 Warp Zone](docs/LAUNCHER.md)
+- [Guía de Mario Roguelike R64](docs/MARIO-ROGUELIKE-R64.md)
+- [Preguntas frecuentes y problemas](docs/FAQ.md)
+
+## Así se ve
+
+<p align="center"><img src="docs/img/launcher-juegos.png" alt="El launcher: pantalla Juegos con la conexión en verde" width="820"></p>
+<p align="center"><img src="docs/img/overlay.png" alt="El overlay en OBS: cada regalo y lo que provoca; al llegar uno, la tarjeta salta y sale el nombre del viewer" width="820"></p>
+
+## Requisitos
+
+- Windows 10 u 11 (64 bits).
+- Un directo de TikTok LIVE y OBS o TikTok LIVE Studio.
+- El launcher y el juego en el mismo PC (vienen configurados en el puerto `8765`).
+
+## ¿Encontraste un bug?
+
+Abre un [Issue](https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose) y cuéntame qué pasó, qué esperabas
+y, si puedes, adjunta una captura. Para el launcher ayuda mucho el **paquete de diagnóstico**
+(*Diagnóstico → Descargar paquete*).
+
+---
+
+Hecho por **[Ryvack64](https://github.com/RyVack64)** · el más giga pro.
+
+Mario Roguelike R64 está hecho con Gatete Mario Engine 9 (BSD 3-Clause). Mario y todos sus personajes, gráficos y
+sonidos son © de Nintendo: es un fan game gratuito y sin ánimo de lucro, sin relación con Nintendo. No se vende.
+Más detalles en [docs/CREDITOS.md](docs/CREDITOS.md).

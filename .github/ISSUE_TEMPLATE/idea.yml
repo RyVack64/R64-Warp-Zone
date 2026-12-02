@@ -1,0 +1,22 @@
+name: Proponer una idea
+description: Una mejora o algo nuevo para el launcher o el juego.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: programa
+    attributes:
+      label: ¿Para qué programa?
+      options:
+        - R64 Warp Zone (launcher)
+        - Mario Roguelike R64 (juego)
+        - Un juego nuevo
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Tu idea
+      description: ¿Qué te gustaría y por qué haría mejor tus directos?
+    validations:
+      required: true
