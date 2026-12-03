@@ -22,7 +22,7 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 | Programa | Qué es | Versión |
 |---|---|---|
 | **R64 Warp Zone** | El launcher: conecta tu directo de TikTok con el juego y pone un overlay en OBS. | 0.1.0 · Windows · 0.2.0 Android (beta) |
-| **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.0.1 · Windows · 1.1.0 Android (beta) |
+| **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.0.1 · Windows · 1.1.1 Android (beta) |
 
 ## Empieza en 10 minutos
 
@@ -41,7 +41,7 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 Juega y haz tu directo **solo con el móvil**: el juego y el launcher van en el mismo teléfono.
 
 1. Desde el móvil, descarga los dos APK: [`R64-Warp-Zone-0.2.0.apk`](https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.2.0)
-   y [`Mario-Roguelike-R64-1.1.0.apk`](https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.1.0).
+   y [`Mario-Roguelike-R64-1.1.1.apk`](https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.1.1).
 2. Ábrelos para instalarlos (Android pedirá permiso para instalar apps de origen desconocido).
 3. En el launcher: pega tu clave de Euler Stream en **Ajustes** y acepta **Quitar restricción** de batería.
 4. Abre el juego y luego, en el launcher, **Juegos → Probar conexión**. **En vivo** → tu usuario → **Conectar**.
