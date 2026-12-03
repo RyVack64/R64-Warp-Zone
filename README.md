@@ -31,7 +31,7 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 4. En el launcher: **Juegos → Probar conexión**. Si sale en verde, ya están conectados.
 5. **Juegos → Overlay → Copiar** y pega la URL en OBS (Fuente → Navegador, 1920×1080).
 6. **Crea tu clave gratis de Euler Stream** (una sola vez): crea una cuenta en
-   [eulerstream.com](https://www.eulerstream.com/register), en su **Dashboard** crea una **API key** y pégala en
+   [eulerstream.com](https://www.eulerstream.com/register), en su **Dashboard** pulsa **API Keys**, crea una clave y pégala en
    el launcher en **Ajustes → Sign API Key de Eulerstream**. Sin ella la conexión puede fallar.
 7. **En vivo**: escribe tu usuario de TikTok y pulsa **Conectar**. ¡Listo!
 

@@ -58,7 +58,7 @@ primer directo**. Es gratis y no pide tarjeta.
 
 1. Entra en [eulerstream.com/register](https://www.eulerstream.com/register) y crea una cuenta gratis
    (con tu email o con Google, GitHub o Microsoft).
-2. Ya dentro, ve al **Dashboard** y crea una **API key** nueva.
+2. Ya dentro, ve al **Dashboard**, pulsa el botón **API Keys** y crea una clave nueva.
    **Cópiala en ese momento:** Euler Stream solo la muestra una vez (si la pierdes, creas otra).
 3. En el launcher ve a **Ajustes**, pégala en **Sign API Key de Eulerstream** y guárdala.
    Verás solo los últimos caracteres: eso indica que quedó guardada.
