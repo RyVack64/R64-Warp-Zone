@@ -8,7 +8,8 @@
 <p align="center">
   <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.1.0"><b>Descargar el launcher</b></a> ·
   <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.0.0"><b>Descargar el juego</b></a> ·
-  <a href="https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose">Reportar un bug</a>
+  <a href="https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose">Reportar un bug</a> ·
+  <a href="https://ryvack64.github.io">Mi web</a>
 </p>
 
 ---
@@ -56,7 +57,7 @@ y, si puedes, adjunta una captura. Para el launcher ayuda mucho el **paquete de 
 
 ---
 
-Hecho por **[Ryvack64](https://github.com/RyVack64)** · el más giga pro.
+Hecho por **[Ryvack64](https://ryvack64.github.io)** · el más giga pro.
 
 Mario Roguelike R64 está hecho con Gatete Mario Engine 9 (BSD 3-Clause). Mario y todos sus personajes, gráficos y
 sonidos son © de Nintendo: es un fan game gratuito y sin ánimo de lucro, sin relación con Nintendo. No se vende.
