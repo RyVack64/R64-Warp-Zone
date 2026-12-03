@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/launcher-v0.1.0"><b>Descargar el launcher</b></a> ·
-  <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.0.0"><b>Descargar el juego</b></a> ·
+  <a href="https://github.com/RyVack64/R64-Warp-Zone/releases/tag/mario-roguelike-r64-v1.0.1"><b>Descargar el juego</b></a> ·
   <a href="https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose">Reportar un bug</a> ·
   <a href="https://ryvack64.github.io">Mi web</a>
 </p>
@@ -21,11 +21,11 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 | Programa | Qué es | Versión |
 |---|---|---|
 | **R64 Warp Zone** | El launcher: conecta tu directo de TikTok con el juego y pone un overlay en OBS. | 0.1.0 · Windows |
-| **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.0.0 · Windows |
+| **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.0.1 · Windows |
 
 ## Empieza en 5 minutos
 
-1. **Descarga los dos** desde Releases: `R64-Warp-Zone-Setup-0.1.0.exe` y `Mario-Roguelike-R64-1.0.0.zip`.
+1. **Descarga los dos** desde Releases: `R64-Warp-Zone-Setup-0.1.0.exe` y `Mario-Roguelike-R64-1.0.1.zip`.
 2. **Instala el launcher.** Windows avisará porque es un programa nuevo: *Más información* → *Ejecutar de todas formas*.
 3. **Abre el juego** (descomprime el zip y abre `Mario Roguelike R64.exe`).
 4. En el launcher: **Juegos → Probar conexión**. Si sale en verde, ya están conectados.
