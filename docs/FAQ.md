@@ -19,7 +19,9 @@ El programa es nuevo y no está firmado. Pulsa **Más información** → **Ejecu
 
 ### No conecta al directo
 El directo tiene que estar empezado. Si dice *offline* justo al empezar, espera unos segundos y vuelve a intentarlo.
-Si sale "límite del servidor de firmas", pon una *Sign API Key* gratuita de eulerstream.com en **Ajustes**.
+Si sale "límite del servidor de firmas", te falta la clave de Euler Stream: crea una cuenta gratis en
+[eulerstream.com](https://www.eulerstream.com/register), crea una **API key** en su **Dashboard** y pégala en
+**Ajustes → Sign API Key de Eulerstream**. Paso a paso en la [guía del launcher](LAUNCHER.md#5-crea-tu-clave-de-euler-stream-una-sola-vez).
 
 ### ¿Puedo usar dos juegos a la vez?
 Sí: cada juego tiene su propio puerto. Cambia el de uno en el juego y en el launcher.

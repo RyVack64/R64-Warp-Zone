@@ -50,7 +50,26 @@ Al llegar un regalo, su tarjeta salta, sale una moneda y aparece el nombre de qu
 
 Puedes cambiar el tamaño, las columnas, el fondo, las páginas y los sonidos: los cambios llegan al instante.
 
-## 5. ¡A tu directo!
+## 5. Crea tu clave de Euler Stream (una sola vez)
+
+Para leer tu directo de TikTok, el launcher usa el servidor de firmas de **[Euler Stream](https://www.eulerstream.com)**.
+Sin una clave propia la conexión puede fallar con *"límite del servidor de firmas"*, así que **créala antes de tu
+primer directo**. Es gratis y no pide tarjeta.
+
+1. Entra en [eulerstream.com/register](https://www.eulerstream.com/register) y crea una cuenta gratis
+   (con tu email o con Google, GitHub o Microsoft).
+2. Ya dentro, ve al **Dashboard** y crea una **API key** nueva.
+   **Cópiala en ese momento:** Euler Stream solo la muestra una vez (si la pierdes, creas otra).
+3. En el launcher ve a **Ajustes**, pégala en **Sign API Key de Eulerstream** y guárdala.
+   Verás solo los últimos caracteres: eso indica que quedó guardada.
+
+> **Tu clave es personal.** No la compartas ni la enseñes en el directo. Si se te escapa, bórrala en el Dashboard
+> de Euler Stream y crea otra. El paquete de *Diagnóstico* del launcher nunca la incluye.
+>
+> El plan gratuito llega de sobra para hacer directos. La guía oficial de Euler Stream está en
+> [eulerstream.com/docs](https://www.eulerstream.com/docs).
+
+## 6. ¡A tu directo!
 
 1. Empieza tu directo en TikTok.
 2. En **En vivo** escribe tu usuario (sin @) y pulsa **Conectar**.
@@ -64,8 +83,8 @@ El **Simulador** de esa misma pantalla lanza eventos de prueba sin estar en dire
 
 - **Historial:** cada directo, evento y envío al juego.
 - **Diagnóstico:** errores con detalle y un paquete `.zip` (sin contraseñas ni sesiones) para adjuntar en un Issue.
-- **Ajustes:** sesión de TikTok (solo para directos con restricción de edad), *Sign API Key* de eulerstream.com si
-  ves "límite del servidor de firmas", reintentos y acceso desde la red local.
+- **Ajustes:** *Sign API Key* de Euler Stream ([paso 5](#5-crea-tu-clave-de-euler-stream-una-sola-vez)), sesión de
+  TikTok (solo para directos con restricción de edad), reintentos y acceso desde la red local.
 
 ## Descargas de esta versión
 

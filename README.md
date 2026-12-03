@@ -23,14 +23,17 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 | **R64 Warp Zone** | El launcher: conecta tu directo de TikTok con el juego y pone un overlay en OBS. | 0.1.0 · Windows |
 | **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.0.1 · Windows |
 
-## Empieza en 5 minutos
+## Empieza en 10 minutos
 
 1. **Descarga los dos** desde Releases: `R64-Warp-Zone-Setup-0.1.0.exe` y `Mario-Roguelike-R64-1.0.1.zip`.
 2. **Instala el launcher.** Windows avisará porque es un programa nuevo: *Más información* → *Ejecutar de todas formas*.
 3. **Abre el juego** (descomprime el zip y abre `Mario Roguelike R64.exe`).
 4. En el launcher: **Juegos → Probar conexión**. Si sale en verde, ya están conectados.
 5. **Juegos → Overlay → Copiar** y pega la URL en OBS (Fuente → Navegador, 1920×1080).
-6. **En vivo**: escribe tu usuario de TikTok y pulsa **Conectar**. ¡Listo!
+6. **Crea tu clave gratis de Euler Stream** (una sola vez): crea una cuenta en
+   [eulerstream.com](https://www.eulerstream.com/register), en su **Dashboard** crea una **API key** y pégala en
+   el launcher en **Ajustes → Sign API Key de Eulerstream**. Sin ella la conexión puede fallar.
+7. **En vivo**: escribe tu usuario de TikTok y pulsa **Conectar**. ¡Listo!
 
 Guías completas, paso a paso y con capturas:
 
@@ -48,6 +51,7 @@ Guías completas, paso a paso y con capturas:
 - Windows 10 u 11 (64 bits).
 - Un directo de TikTok LIVE y OBS o TikTok LIVE Studio.
 - El launcher y el juego en el mismo PC (vienen configurados en el puerto `8765`).
+- Una cuenta gratuita de [Euler Stream](https://www.eulerstream.com) para la *Sign API Key*.
 
 ## ¿Encontraste un bug?
 
