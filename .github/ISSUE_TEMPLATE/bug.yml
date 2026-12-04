@@ -3,20 +3,11 @@ description: Algo no funciona como debería.
 title: "[Bug] "
 labels: ["bug"]
 body:
-  - type: dropdown
-    id: programa
-    attributes:
-      label: ¿En qué programa?
-      options:
-        - R64 Warp Zone (launcher)
-        - Mario Roguelike R64 (juego)
-    validations:
-      required: true
   - type: input
     id: version
     attributes:
       label: Versión
-      placeholder: "0.1.0 / 1.0.0"
+      placeholder: "0.3.1"
   - type: textarea
     id: que
     attributes:

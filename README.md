@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/RyVack64/R64-Warp-Zone/releases"><b>Descargar el launcher</b></a> ·
-  <a href="https://github.com/RyVack64/R64-Warp-Zone/releases"><b>Descargar el juego</b></a> ·
+  <a href="https://github.com/RyVack64/Mario-Roguelike-R64/releases"><b>Descargar el juego</b></a> ·
   <a href="#android-beta"><b>Android (beta)</b></a> ·
   <a href="https://github.com/RyVack64/R64-Warp-Zone/issues/new/choose">Reportar un bug</a> ·
   <a href="https://ryvack64.github.io">Mi web</a>
@@ -15,18 +15,18 @@
 
 ---
 
-Aquí se publican las **descargas** de mis programas. Cada versión nueva sale en
+Aquí se publican las **descargas del launcher**. Cada versión nueva sale en
 [Releases](https://github.com/RyVack64/R64-Warp-Zone/releases), y en
 [Issues](https://github.com/RyVack64/R64-Warp-Zone/issues) puedes reportar bugs y proponer ideas.
 
 | Programa | Qué es | Versión |
 |---|---|---|
 | **R64 Warp Zone** | El launcher: conecta tu directo de TikTok con el juego y pone un overlay en OBS. | 0.1.0 · Windows · 0.3.1 Android (beta) |
-| **Mario Roguelike R64** | Niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. | 1.1.3 · Windows · 1.1.3 Android (beta) |
+| **[Mario Roguelike R64](https://github.com/RyVack64/Mario-Roguelike-R64)** | El juego: niveles aleatorios cada vez más difíciles, salud estilo N64 y un récord que batir. Tiene su propio repositorio y sus propias descargas. | 1.1.3 · Windows y Android (beta) |
 
 ## Empieza en 10 minutos
 
-1. **Descarga los dos** desde Releases: el instalador del launcher (`R64-Warp-Zone-Setup-….exe`) y el zip del juego (`Mario-Roguelike-R64-….zip`) de la versión más reciente.
+1. **Descarga los dos**, cada uno de sus Releases: el instalador del launcher (`R64-Warp-Zone-Setup-….exe`) desde [los Releases del launcher](https://github.com/RyVack64/R64-Warp-Zone/releases) y el zip del juego (`Mario-Roguelike-R64-….zip`) desde [los Releases del juego](https://github.com/RyVack64/Mario-Roguelike-R64/releases). Baja siempre la versión más reciente.
 2. **Instala el launcher.** Windows avisará porque es un programa nuevo: *Más información* → *Ejecutar de todas formas*.
 3. **Abre el juego** (descomprime el zip y abre `Mario Roguelike R64.exe`).
 4. En el launcher: **Juegos → Probar conexión**. Si sale en verde, ya están conectados.
@@ -41,7 +41,7 @@ Aquí se publican las **descargas** de mis programas. Cada versión nueva sale e
 Juega y haz tu directo **solo con el móvil**: el juego y el launcher van en el mismo teléfono.
 
 1. Desde el móvil, descarga los dos APK: [el APK del launcher](https://github.com/RyVack64/R64-Warp-Zone/releases)
-   y [el APK del juego](https://github.com/RyVack64/R64-Warp-Zone/releases).
+   y [el APK del juego](https://github.com/RyVack64/Mario-Roguelike-R64/releases).
 2. Ábrelos para instalarlos (Android pedirá permiso para instalar apps de origen desconocido).
 3. En el launcher: pega tu clave de Euler Stream en **Ajustes** y acepta **Quitar restricción** de batería.
 4. Configura todo **antes** de empezar: Android pausa el juego cuando lo minimizas (no recibe regalos y **Probar conexión** no le llega).
@@ -54,7 +54,7 @@ Requiere Android 7 o superior (64 bits). Es una beta: si algo falla, [abre un Is
 Guías completas, paso a paso y con capturas:
 
 - [Guía del launcher R64 Warp Zone](docs/LAUNCHER.md)
-- [Guía de Mario Roguelike R64](docs/MARIO-ROGUELIKE-R64.md)
+- [Guía de Mario Roguelike R64](https://github.com/RyVack64/Mario-Roguelike-R64#readme)
 - [Preguntas frecuentes y problemas](docs/FAQ.md)
 
 ## Así se ve

@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: ¿Problemas o ideas para Mario Roguelike R64?
+    url: https://github.com/RyVack64/Mario-Roguelike-R64/issues/new/choose
+    about: El juego tiene su propio repositorio, con sus Issues y sus descargas.
